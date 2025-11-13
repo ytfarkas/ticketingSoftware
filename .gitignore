@@ -1,0 +1,22 @@
+# Root ignores
+.DS_Store
+Thumbs.db
+
+# Ignore env files anywhere
+**/.env
+**/.env.*
+
+# Node modules anywhere
+**/node_modules/
+**/build/
+**/dist/
+
+# Logs
+**/*.log
+logs/
+
+# React specific
+client/build/
+
+# TypeScript output
+server/dist/
